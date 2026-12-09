@@ -118,17 +118,17 @@ The failed probe — the page encoded `<b>hello</b>` into
 `&lt;b&gt;hello&lt;/b&gt;` before sending, and the chat
 shows the literal text.
 
-![Encoded b-tag message in WebSockets history](Images/websocket-lab1-encoded-b-tag.png)
+![Encoded b-tag message in WebSockets history](Images/websocket-lab1-alert-popup.png)
 
 The intercepted message in Burp, edited to the raw
 `<img src=x onerror=alert(1)>` payload, before forwarding.
 
-![Intercepted WebSocket message with the img payload](Images/websocket-lab1-intercept-payload.png)
+![Intercepted WebSocket message with the img payload](Images/websocket-lab1-encoded-b-tag.png)
 
 The `alert(1)` popup firing after the message was
 forwarded — the lab marked itself solved.
 
-![alert(1) popup in the browser](Images/websocket-lab1-alert-popup.png)
+![alert(1) popup in the browser](Images/websocket-lab1-intercept-payload.png)
 
 ## Impact
 
